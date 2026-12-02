@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Selection kit",
+    "description": "Select text in the conversation to annotate it or mark it as a reading highlight. Add to chat collects numbered annotations: a small blue speech-bubble number sits at the end of the passage, a chip inside the composer card shows the count, and hovering it lists every annotation with edit and delete actions. Sending your message inserts the numbered block in front of your question. Highlight paints a reading mark in pure yellow by default, recolorable on click and configurable (default color, opacity, custom color) in its settings."
+  }
+}

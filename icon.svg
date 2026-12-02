@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selection and highlight">
+  <defs>
+    <mask id="sk-mask">
+      <rect width="36" height="36" fill="#fff"/>
+      <circle cx="11" cy="11" r="2.6" fill="#000"/>
+      <circle cx="11" cy="18" r="2.6" fill="#000"/>
+      <circle cx="11" cy="25" r="2.6" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="6" y="6" width="24" height="24" rx="5" fill="#F5C451"/>
+  <rect x="4" y="5" width="22" height="16" rx="4" fill="#3E63B0" mask="url(#sk-mask)"/>
+  <path d="M26 21h4" stroke="#3E63B0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M23 26h7" stroke="#3E63B0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M12 12h8" stroke="#DCE6F7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 17h5" stroke="#DCE6F7" stroke-width="2" stroke-linecap="round"/>
+</svg>
